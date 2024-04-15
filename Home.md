@@ -55,5 +55,5 @@ The ledstrip library acts as a wrapper for [light_ws2812](https://github.com/cpl
 ### Rainbow.c
 [Rainbow.c](https://youtube.com/shorts/1I65b9L863g?feature=shared)
 
-### Rainbow.c
+### RGB.c
 [RGB.c](https://youtube.com/shorts/-Ujk_FAPxeo?feature=shared)
