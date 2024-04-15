@@ -1,4 +1,4 @@
-# ledstrip Library:
+# ledstrip Library: WS2812B
 ---
 ## Blake Rile
 ---
