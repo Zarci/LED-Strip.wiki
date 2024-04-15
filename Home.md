@@ -15,6 +15,8 @@ The ledstrip library is a wrapper for [light_ws2812](https://github.com/cpldcpu/
 
 ```git clone https://github.com/Zarci/LED-Strip.git```
 
+```cd  PlatformIO/ ```
+
 2. Copy one of the examples found [here](https://github.com/Zarci/LED-Strip/tree/main/PlatformIO/test/Examples) into main.c
 
 3. Upload and go!
