@@ -68,23 +68,18 @@ Depending on your application, you may need to upgrade the power supply. Ex. Out
 ---
 ### Defined functions
 - begin(struct led_strip *strip, int number_pixels, int nType);
-
-      - Initializes the data structure and allocates space on the flash ram for the dynamic led array.
+    * Initializes the data structure and allocates space on the flash ram for the dynamic led array.
+    * The nType for this should be set to "LED_TYPE_WS2812_RGB"
 - show(struct led_strip *strip);
-
-      - Sends the entire led "state" or color array to the WS2812 chip
+    * Sends the entire led "state" or color array to the WS2812 chip
 - setPixelColor(struct led_strip *strip, int num, uint8_t red, uint8_t green, uint8_t blue);
-
-      - Edits the cRGB struct and changes the color of a specific pixel.
+    * Edits the cRGB struct and changes the color of a specific pixel.
 - fill(struct led_strip *strip, uint8_t red, uint8_t green, uint8_t blue);
-
-      - Uses setPixelColor to fill the length of the LED strip.
+    * Uses setPixelColor to fill the length of the LED strip.
 - setBrightness(struct led_strip *strip, uint8_t brightness);
-
-      - Modifies the led array by increasing/decreasing the RGB values equally.
+    * Modifies the led array by increasing/decreasing the RGB values equally.
 - clear(struct led_strip *strip);
-
-      - Fill is used to turn off all the LEDs.
+    * Fill is used to turn off all the LEDs.
 
 ### led_strip Data Structure
 - int length;             // Number of LEDs
