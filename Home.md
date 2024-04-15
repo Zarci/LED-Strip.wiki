@@ -8,6 +8,12 @@
 The ledstrip library is a wrapper for [light_ws2812](https://github.com/cpldcpu/light_ws2812), exposing useful color matrix functions written in C.
  - I've also built some examples using this library so you can easily integrate it into your project.
 
+## How it works.
+
+This library abstracts the complexities from the [light_ws2812](https://github.com/cpldcpu/light_ws2812) library, which uses a one-wire protocol called NZR.
+As data is sent down the chain/line of LEDs, each WS2812B grabs the first 24 bits it sees, corresponding to the 3, 8-bit color values, and closes its data ingestion latch, passing on the rest of the data to the next chip repeating until it reaches the end of the line. 
+
+The chip determines a 0 if it reads a .4us pulse and a 1 if it reads a .8us pulse with a total period of 150ns.
 ## Circuit Setup
 
 Connect GND and Vcc to the GND pin and the +5v Pin on the Arduino UNO. By default, the code is set for data on Arduino pin 8, but this can be changed later in this wiki.
